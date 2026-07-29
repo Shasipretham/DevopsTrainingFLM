@@ -1,0 +1,22 @@
+EBS->ELASTIC BLOCK STORAGE
+
+->create volume -> attach to instance
+and mount directory to Volume
+ 7  mkfs -t xfs /dev/nvme1n1
+    8  cd
+    9  ls
+   10  mount /dev/nvme1n1 shasi/
+   11  df -h
+-----------------------------------------------------------------
+if you want to munt these volume to other instance
+create snapshot of that volume->create new volume using that Snapshot
+ mkdir pre
+    6  mount /dev/nvme1n1 pre/
+attach that volume to specific directory
+NOTE: REPLICATION WILL NOT AVILABLE IN EBS
+AND WE HAVE TO USE SAME AVILABILITY ZONE
+=====================================================================================================================
+EFS (ELASTIC FILE SYSTEM)
+---------------------------
+ sudo yum update -y && sudo yum install -y amazon-efs-utils
+   40  sudo mount -t efs -o tls fs-05325e59aa5aaf5e9:/ /var/www/html
