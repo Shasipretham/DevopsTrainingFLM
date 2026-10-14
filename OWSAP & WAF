@@ -1,0 +1,17 @@
+OPENSOURCE WEB APPLICATION SECURE PROJECT
+-----------------------------------------------
+1.to test code we are using Sonarqube 
+2.to test image we are using trivy
+3.to test dependencies we are using OSWAP
+
+install plugin OWASP Dependency-Check,OWASP Dependency-Track
+add dependency check
+**/dependecy-check-report.xml
+and
+invole depemdency check also
+   ->add aruguments->--scan ./ --disableYarnAudit --disableNodeAudit
+we have to add NVD API also
+go to nvd API site and enter detailes it will give one API key take that and add to secret text
+and add in tools also with git version
+
+===================================================================================================================
