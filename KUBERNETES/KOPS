@@ -622,7 +622,7 @@ chmod 700 get_helm.sh
 step-1 
 -----
 helm create shasi ->to create helm chart
-when you run these command it will generate two folders
+when you run these command it will generate two folders alon name you enterd
 [root@ip-172-31-19-204 shasi]# ls
 Chart.yaml  charts  templates  values.yaml
 -----------------------------------------------------------------------------------------
