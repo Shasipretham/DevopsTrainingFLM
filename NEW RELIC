@@ -1,0 +1,24 @@
+NEW RELIC:
+==========
+it is used to monitor the containers
+
+->first we ave to create account in NEW RELIC
+select your stack you workin wit
+Docker , jenkins, K8s,prometioues
+->next->craete key wit Docker copy key and keep it safe
+->install with Basic->default host
+-> them it will give command install in master node
+
+->after runnin these command it monitor all cantainers in our server
+->then test connection after gettin succefull
+===============================================
+ALEART MANAEMENT SETUP
+------------------------
+->create aleart condiation
+->set cpu peracentae all tose things
+->after add mail in initial policy->notification->create work flow
+add mail and test 
+
+
+
+
